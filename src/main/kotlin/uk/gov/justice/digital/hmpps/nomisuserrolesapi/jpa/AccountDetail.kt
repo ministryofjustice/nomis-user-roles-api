@@ -41,5 +41,5 @@ data class AccountDetail(
 
   fun isActive(): Boolean = AccountStatus.activeStatuses().contains(status)
 
-  fun isAdmin(): Boolean = accountProfile === AccountProfile.TAG_ADMIN
+  fun isAdmin(): Boolean = accountProfile === AccountProfile.TAG_ADMIN || accountProfile === AccountProfile.TAG_SYSTEM
 }

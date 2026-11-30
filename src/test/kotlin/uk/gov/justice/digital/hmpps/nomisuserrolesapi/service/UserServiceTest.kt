@@ -217,6 +217,12 @@ internal class UserServiceTest {
       )
       assertThat(accountDetailIsAdmin.isAdmin()).isTrue
 
+      val accountDetailIsSystem = AccountDetail(
+        "user",
+        profile = AccountProfile.TAG_SYSTEM.name,
+      )
+      assertThat(accountDetailIsSystem.isAdmin()).isTrue
+
       val accountDetailIsNotAdmin = AccountDetail(
         "user",
         profile = AccountProfile.TAG_GENERAL.name,
